@@ -466,6 +466,9 @@ pip install -e ".[dev]"
 pytest        # unit tests always run; corpus tests skip without samples
 ```
 
+[`AGENTS.md`](AGENTS.md) holds the working rules, the current state, where the test
+corpora and benchmark tools come from, and the design notes.
+
 ## Packaging
 
 Builds a standard wheel + sdist (hatchling); both pass `twine check`:

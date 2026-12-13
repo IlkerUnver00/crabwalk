@@ -4,7 +4,8 @@
 This page runs them. Each tool went over the same 47 recordings with the rules its release
 ships, and the same yardstick was applied to all three outputs. The raw per-file numbers are
 in [`benchmark/results.json`](benchmark/results.json). [`scripts/benchmark.py`](../scripts/benchmark.py)
-reproduces them. Both engines have since fixed a bug this benchmark found; the
+reproduces them. crabwalk's rows in that file are the current version's; its first run is the
+same file at commit `9d23709`. Both engines have since fixed a bug this benchmark found; the
 [rerun](#rerun-with-the-fixed-engines) with the fixed releases is at the end, and the sections
 before it report the first run as it was measured.
 
