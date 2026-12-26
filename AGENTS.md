@@ -35,7 +35,7 @@ How the work has been done so far, worth keeping:
 - The project is finished and nothing is pending. v0.1.0 is tagged and released (at
   `40e2fea`). `main` is ahead of it by the project page, the doctype fix and the benchmark
   rerun; the detection rules are the same.
-- 16 rules, 464 tests (428 in CI; the 36 in `tests/test_corpus.py` need `samples/`).
+- 16 rules, 472 tests (436 in CI; the 36 in `tests/test_corpus.py` need `samples/`).
 - Live site: <https://ilkerunver00.github.io/crabwalk/> (project page) and `/demo/`, rebuilt
   from `main` on every push.
 - Both bugs this project reported upstream are fixed and closed: Yamato-Security/hayabusa#1932
@@ -56,7 +56,7 @@ Ideas, none started:
 
 ## Set up from a fresh clone
 
-The code, the demo logs and 428 tests work without `samples/`. `pip` fetches evtx, pytest and
+The code, the demo logs and 436 tests work without `samples/`. `pip` fetches evtx, pytest and
 hatchling from PyPI:
 
 ```powershell
@@ -68,7 +68,7 @@ python -m venv .venv
 .venv\Scripts\crabwalk.exe hunt demo/evtx
 ```
 
-Expect `428 passed, 36 skipped`, or `464 passed` with the corpora in place. Do not add `-q`:
+Expect `436 passed, 36 skipped`, or `472 passed` with the corpora in place. Do not add `-q`:
 `pyproject.toml` sets it already, and a second one hides that line. On Linux or macOS the
 interpreter is `.venv/bin/python`.
 
@@ -181,7 +181,7 @@ Chainsaw's archive has the same name in every release.
   (len(ALL_RULES)) and the version (__version__); the demo lives under /demo/
   (root report.html/attack-paths.html redirect there; a root copy of navigator-layer.json
   keeps pre-move Navigator links working). Everything else on the page is static, like
-  DETECTIONS.md's counts: test counts (464, 428 in CI, 36 corpus), benchmark tables and
+  DETECTIONS.md's counts: test counts (472, 436 in CI, 36 corpus), benchmark tables and
   highlights, CW-016 3/3, 571 files, module count, "10 kanalda 54 olay ID'si", the 22/7
   ground-truth entries, per-rule corpus counts and the 13-of-16 corpus-validated rules, the
   demo path hosts and 10.0.2.16. Update them when those change. Uppercase-styled labels on a

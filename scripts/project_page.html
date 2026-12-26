@@ -245,7 +245,7 @@ footer .mono{color:var(--faint)}
 
   <div class="stats">
     <div class="stat"><div class="n">{{rule_count}}</div><div class="l">tespit kuralı · her bulgu ATT&amp;CK tekniğiyle</div></div>
-    <div class="stat"><div class="n">464</div><div class="l">test · 428'i CI'da (Python 3.10–3.12), 36 korpus testi yerelde</div></div>
+    <div class="stat"><div class="n">472</div><div class="l">test · 436'sı CI'da (Python 3.10–3.12), 36 korpus testi yerelde</div></div>
     <div class="stat"><div class="n">571</div><div class="l">herkese açık EVTX dosyasında çalıştırıldı · iki bağımsız korpus</div></div>
     <div class="stat"><div class="n">3/3</div><div class="l">CW-016 kör puanlandı: 3 RDP-hijack dosyasının 3'ünde tetiklendi, diğer 290 dosyada sessiz</div></div>
   </div>
@@ -574,14 +574,14 @@ crabwalk hunt demo/evtx --report report.html --graph attack-paths.html --story s
     <p class="sec-intro">Her kural elle kurulmuş olaylarla sınanır. 16 kuraldan 13'ü gerçek saldırı
       dosyalarında da doğrulandı; CW-001, CW-002 ve CW-010 yalnızca birim testleriyle.</p>
     <div class="grid2">
-      <div class="card"><span class="k">464 test</span><h3>Sentetik olaylar, gerçek dosyalar</h3>
+      <div class="card"><span class="k">472 test</span><h3>Sentetik olaylar, gerçek dosyalar</h3>
         <p>Birim testleri her kuralı elle kurulmuş olaylarla ve saldırganın varyantlarıyla sınar.
           Referans listesi (<span lang="en">ground truth</span>), EVTX-ATTACK-SAMPLES'tan 22 (dosya,
           teknik, kural) girdisinin her birinde beklenen kuralın o dosyada tetiklendiğini ve beklenen
           tekniğin bulgularda yer aldığını, başka saldırılara ait 7 dosyada ise ilgili kuralın sessiz kaldığını doğrular; her
           dosya tek başına işlenir. Demo dosyalarının beklenen sonuçları testlerde sabittir; her CI koşusu bunları yeniden
           denetler. 36
-          korpus testi, korpus depoda olmadığı için yerelde çalışır; CI'da 428 test çalışır.</p></div>
+          korpus testi, korpus depoda olmadığı için yerelde çalışır; CI'da 436 test çalışır.</p></div>
       <div class="card"><span class="k">Yığın</span><h3>Ağır bağımlılık yok</h3>
         <p class="stack"><b>Python 3.10+</b> · <b>evtx</b> — EVTX ayrıştırma (pyevtx-rs)<br>
         <b>tomli</b> — yalnızca Python 3.10'da, TOML ayarları için<br>
