@@ -30,18 +30,18 @@ How the work has been done so far, worth keeping:
   allowlist each found a real hole, one of them opened by relaxing a fail-closed check for
   convenience.
 
-## Where things stand (2026-12-13)
+## Where things stand (2026-12-26)
 
 - The project is finished and nothing is pending. v0.1.0 is tagged and released (at
-  `40e2fea`). `main` is ahead of it by the project page, the doctype fix and the benchmark
-  rerun; the detection rules are the same.
+  `40e2fea`). `main` is ahead of it by the project page, the doctype fix, the benchmark
+  rerun and eight tests of the shared page style; the detection rules are the same.
 - 16 rules, 472 tests (436 in CI; the 36 in `tests/test_corpus.py` need `samples/`).
 - Live site: <https://ilkerunver00.github.io/crabwalk/> (project page) and `/demo/`, rebuilt
   from `main` on every push.
 - Both bugs this project reported upstream are fixed and closed: Yamato-Security/hayabusa#1932
   (4.2.0) and WithSecureOpenSource/chainsaw#245 (2.17.1).
 - The benchmark covers Hayabusa 4.1.0 and 4.2.0, Chainsaw 2.16.5 and 2.17.1. Newer releases
-  exist (4.5.2 and 2.18.1 on this date) and have not been measured.
+  exist (4.6.0 and 2.18.3 on this date) and have not been measured.
 - Not on PyPI. Uploading needs the owner's account and token; the owner does it.
 
 Ideas, none started:
