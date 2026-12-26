@@ -30,7 +30,7 @@ registry write on a busy host.
 - **Unit tests** (`tests/test_rules.py`, `tests/test_pipes.py`, `tests/test_dcom.py`,
   `tests/test_remote_files.py`, `tests/test_rdp.py`, `tests/test_config.py`) run each rule on
   synthetic events.
-  `pytest tests`: 464 passed.
+  `pytest tests`: 472 passed.
 - **Ground-truth corpus** (`tests/test_corpus.py`) runs over
   [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) (GPL-3.0, not
   vendored, under `samples/EVTX-ATTACK-SAMPLES`). `GROUND_TRUTH` has 22 (file, technique,

@@ -20,7 +20,7 @@ every finding to MITRE ATT&CK.
   ([write-up](docs/writeups/01-renamed-psexec-source-host.md)).
 - **Correlation, not a stream of alerts.** One finding per attack step, steps joined across
   hosts into an attack-path graph and a dated story that states its own caveats. 16 rules,
-  464 tests, each rule documented with its blind spots ([reference](docs/DETECTIONS.md)).
+  472 tests, each rule documented with its blind spots ([reference](docs/DETECTIONS.md)).
 - **Measured against Hayabusa and Chainsaw, and reported as measured.** The engines flag more
   files. crabwalk led on lateral-movement alerts on the corpus its rules were written on and
   fell behind, blind, on one they had never seen; every fix that run prompted is listed
